@@ -9,7 +9,6 @@ Prefer a repository's own docs when they exist.
 |------|--------|
 | Bug or feature for a specific project | Open an issue on that repository |
 | Security vulnerability | See [`SECURITY.md`](SECURITY.md) — do **not** file a public issue |
-| Community / Discord questions | [discord-docs](https://github.com/Rethunk-AI/discord-docs) |
 | Org / OSS contact | [oss@rethunk.ai](mailto:oss@rethunk.ai) |
 
 ## Before opening an issue
