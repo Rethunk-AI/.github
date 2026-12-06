@@ -17,4 +17,3 @@ No build. Run `gitleaks git --redact --no-banner`, then open each repo link in t
 
 - The profile lists only repos that exist and are public. When one is created, archived or made private, update the table in the same commit.
 - The legal name is "Rethunk.Tech, LLC", never "Rethunk Technologies".
-- Actions are pinned to a full commit SHA.
