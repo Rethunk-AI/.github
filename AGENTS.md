@@ -6,7 +6,7 @@ Org defaults for Rethunk-AI: the public org profile and the community health fil
 
 - `profile/README.md`: the org page, with the Active table of repos and the links to sibling orgs (Rethunk-Tech, Citadel-Inc).
 - `CODE_OF_CONDUCT.md`, `CONTRIBUTING.md`, `SECURITY.md`, `SUPPORT.md`: org-wide defaults.
-- `.github/workflows/`: CodeQL, dependency review, OpenSSF Scorecard. `.github/dependabot.yml` for the actions.
+- `.github/workflows/`: CodeQL, dependency review, OpenSSF Scorecard.
 - `lefthook.yml` and `.gitleaks.toml`: pre-commit secret scan.
 
 ## Verify
